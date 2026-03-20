@@ -1,0 +1,49 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[3]!./src/app/globals.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 224, 211, 184; /* Soft Gold/Parchment */
+  --background-start-rgb: 10, 12, 16; /* Deep Courtroom Navy */
+  --background-end-rgb: 15, 23, 42;
+}
+
+@layer base {
+  body {
+    color: rgb(var(--foreground-rgb));
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgb(var(--background-end-rgb))
+      )
+      rgb(var(--background-start-rgb));
+    font-family: 'Times New Roman', Times, serif; /* Professional Legal Serif */
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-xl shadow-2xl;
+  }
+  
+  .legal-button {
+    @apply px-6 py-2 bg-[#c5a059] text-black font-bold rounded-sm 
+           hover:bg-[#e5c17b] transition-all duration-300 
+           border-b-2 border-[#8a6d3b] active:transform active:scale-95;
+  }
+}
+
+/* Custom Scrollbar for Legal Aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0c10;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5a059;
+  border-radius: 10px;
+}
